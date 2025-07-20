@@ -1,6 +1,6 @@
 ## Erklärung
 Parkt den Roboter in der ersten leeren Parklücke.
-Das Parkschild wird von der sign_recognition erkannt, dann wird per Kamera und Canny/HoughLines nach der ersten Begrenzungslinie der Parklücken gesucht. Wurde diese gefunden, fährt der Roboter eine fest programmierte Zeit vorwärts und schaut dann per Laserscanner, ob zu seiner rechten Seite genug Platz ist.
+Das Parkschild wird von der sign_recognition erkannt, dann wird per Kamera und Canny/HoughLines nach der ersten Begrenzungslinie der Parklücken gesucht. Wurde diese gefunden, fährt der Roboter eine fest programmierte Zeit vorwärts und schaut dann per Laserscanner, ob zu seiner rechten Seite genug Platz ist. Dabei werden genau 3 Parklücken beobachtet.
 
 ## Parameter
 - deadreconing_time: Fahrzeit zwischen Parklücken
